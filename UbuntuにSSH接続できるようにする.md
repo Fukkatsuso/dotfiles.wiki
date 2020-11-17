@@ -31,6 +31,7 @@ Host hogehoge #ホスト名
     Port 22 #ポート番号
 ```
 
+## 参考
 - [【Ubuntu】自宅のマシンにssh接続して開発するためのセットアップメモ](http://shimbaroid.hatenablog.jp/entry/2017/04/23/172817)
 - [ubuntu 18.04 LTS のサーバーに公開鍵認証でssh接続](https://qiita.com/intel0326/items/f5d90cf1872c8338d9dd)
 - [MacのTerminalで「 ssh 接続名」で SSH 接続](https://qiita.com/blendthink/items/d31e5c19751644129efc)
